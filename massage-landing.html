@@ -169,9 +169,7 @@ src="https://www.facebook.com/tr?id=1314020223797595&ev=PageView&noscript=1"
     if (!name || !phone || !city || !address) { alert('من فضلك اكمل جميع الحقول المطلوبة'); return; }
     if (phone.length < 11) { alert('رقم المحمول يجب أن يكون 11 رقم'); return; }
 
-    <script>
-fbq('track', 'Lead');
-</script>
+    fbq('track', 'Lead');
     fetch('https://script.google.com/macros/s/AKfycbxNSvnje6Nob9H0bG_YXtpz_KgoCGvEdkK_EZf5h9BcIbqN9vgLj2Lbylgt2FFJHLIG/exec', {
       method:'POST', mode:'no-cors',
       headers:{'Content-Type':'application/json'},
